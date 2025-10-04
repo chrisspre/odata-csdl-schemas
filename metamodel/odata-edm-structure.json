@@ -199,7 +199,6 @@
                     "category": "reference",
                     "description": "qualified name of a edm:ComplexType",
                     "ref": "#AttributeBaseType.9.2",
-                    "subcategory": "absolute",
                     "targets": [
                         "ComplexType"
                     ]
@@ -239,7 +238,6 @@
                     "category": "reference",
                     "description": "qualified entity container name",
                     "ref": "#AttributeExtends.24.2",
-                    "subcategory": "absolute",
                     "targets": [
                         "EntityContainer"
                     ]
@@ -266,7 +264,6 @@
                     "category": "reference",
                     "description": "qualified name of an edm:EntityType",
                     "ref": "#AttributeBaseType.9.2",
-                    "subcategory": "absolute",
                     "targets": [
                         "EntityType"
                     ]
@@ -448,7 +445,7 @@
         "PrimitiveType": {
             "description": "One of the pre-defined built-in atomic type types like Edm.Int32 or Edm.String.",
             "ref": "#PrimitiveTypes",
-            "note": "Primitive types are predefined and there is no way to represent them in CSDL. But they are referenceable in multiple contexts in the model.",
+            "note": "Primitive types are predefined and there is no way to represent them in CSDL. But they are referenced from multiple model elements.",
             "children": [],
             "attributes": {
                 "Name": {
@@ -500,7 +497,6 @@
                     "category": "reference",
                     "description": "qualified unbound action name",
                     "ref": "#AttributeAction.28.2",
-                    "subcategory": "absolute",
                     "targets": [
                         "Action"
                     ]
@@ -510,7 +506,6 @@
                     "description": "If the imported action returns an entity or a collection of entities, this specifies the entity set that contains the returned entity/entities",
                     "note": "CSDL XML and CSDL JSON allow to specify this as either just the name of an EntitySet or Singlton in the same container or the target path to an element in a different container.",
                     "ref": "#AttributeEntitySet.28.3",
-                    "subcategory": "absolute",
                     "targets": [
                         "EntitySet",
                         "Singleton"
@@ -536,7 +531,6 @@
                     "category": "reference",
                     "description": "qualified entity type name",
                     "ref": "#AttributeEntityType.25.2",
-                    "subcategory": "absolute",
                     "targets": [
                         "EntityType"
                     ]
@@ -566,7 +560,6 @@
                     "category": "reference",
                     "description": "qualified unbound function name",
                     "ref": "#AttributeFunction.29.2",
-                    "subcategory": "absolute",
                     "targets": [
                         "Function"
                     ]
@@ -575,7 +568,6 @@
                     "category": "reference",
                     "description": "If the imported action returns an entity or a collection of entities, this specifies the entity set that contains the returned entitie(s)",
                     "ref": "#AttributeIncludeInServiceDocument.29.4",
-                    "subcategory": "container-relative",
                     "targets": [
                         "EntitySet",
                         "Singleton"
@@ -637,7 +629,6 @@
                     "category": "reference",
                     "description": "qualified entity type name or collection of that",
                     "ref": "#AttributeType.12.2",
-                    "subcategory": "absolute",
                     "targets": [
                         "EntityType",
                         "ComplexType",
@@ -700,7 +691,7 @@
             }
         },
         "Property": {
-            "description": "A structural property is a property of a structured type",
+            "description": "Properties are used to define the internal structure of entity and complex types.",
             "ref": "#ElementedmProperty.12",
             "children": [
                 "Annotation"
@@ -708,7 +699,6 @@
             "attributes": {
                 "Name": {
                     "category": "basic",
-                    "description": "The name identifier of the element",
                     "ref": "#AttributeName.9.1",
                     "subcategory": "simple-identifier"
                 },
@@ -793,7 +783,6 @@
                     "category": "reference",
                     "description": "qualified entity type name",
                     "ref": "#AttributeType.12.2",
-                    "subcategory": "absolute",
                     "targets": [
                         "EntityType",
                         "ComplexType",
@@ -942,21 +931,13 @@
             }
         },
         "reference": {
-            "description": "Reference Attributes are symbolic references to model elements. They are represented in CSDL XML/JSON as qualified names, type names, target paths, etc.",
-            "name": "Reference Attributes",
-            "subcategories": {
-                "absolute": {
-                    "description": "symbolic references that reference elements in the model. A qualified name or target path",
-                    "displayName": "reference"
-                },
-                "container-relative": {
-                    "description": "name of a EntitySet or Singleton in this elements ontaining entity container",
-                    "displayName": "container relative reference"
-                }
-            }
+            "description": "Reference Attributes are symbolic references to model elements. In CSDL XML/JSON they are represented as qualified names, type names, target paths, etc.",
+            "name": "Reference Attributes"
         },
         "path": {
-            "description": "Path expressions in form of a sequence of model element names. Represented in XML/JSON as a string of element names with delimiters",
+
+            "description": "Path Attribute values are a non-empty sequences of model element each related to the previous one. In XML/JSON they are represented as a sequence of strings of element names with (mostly but not always) '/' delimiters",
+            "note": "Path are different from references in that they describe how one reaches an element through individual steps through connected elements and not just pointing at a single element.",
             "name": "Path Attributes",
             "subcategories": {
                 "Absolute Path": {

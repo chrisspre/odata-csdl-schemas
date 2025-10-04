@@ -163,7 +163,7 @@ class HtmlGenerator {
       if (attr.targets && attr.targets.length > 0) {
         const links = attr.targets.map(target => {
           const targetId = this.makeId(target);
-          return `<a href="#element-${targetId}">${target}</a>`;
+          return `<a href="#${targetId}">${target}</a>`;
         });
         
         // Format with Oxford comma and "or"

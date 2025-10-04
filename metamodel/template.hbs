@@ -188,6 +188,13 @@
       font-style: italic;
       color: #666;
     }
+    
+    .note {
+      font-style: italic;
+      color: #666;
+      margin-top: 5px;
+      font-size: 0.95em;
+    }
 
     
     /* Internal links (relative paths or anchors) */
@@ -226,6 +233,7 @@
       <h3>{{name}}</h3>
       <div class="element-info">
         <p>{{description}} {{#if ref}}<a href="{{../metadata.baseUrl}}{{ref}}" target="_blank" rel="noopener">[spec]</a>{{/if}}</p>
+        {{#if note}}<p class="note">N.b.: {{note}}</p>{{/if}}
         
         <p>
           <span class="label">Children:</span>
@@ -297,41 +305,23 @@
       <h3 id="category-{{id}}">{{name}}</h3>
       <p>{{description}}</p>
       
-      {{#if (eq key "basic")}}
-        {{#if subcategories.length}}
-        <table>
-          <thead>
-            <tr>
-              <th>Name</th>
-              <th>Description</th>
-            </tr>
-          </thead>
-          <tbody>
-            {{#each subcategories}}
-            <tr>
-              <td><strong id="subcategory-{{id}}">{{name}}</strong></td>
-              <td>{{description}}</td>
-            </tr>
-            {{/each}}
-          </tbody>
-        </table>
-        {{/if}}
-      {{/if}}
-      
-      {{#if (eq key "reference")}}
-        <p class="placeholder">Reference attributes contain symbolic references to other model elements. They can be:</p>
-        <ul>
-          <li><strong>Absolute Reference:</strong> References that can point to elements anywhere in the model using qualified names.</li>
-          <li><strong>Relative Reference:</strong> References that are resolved relative to a specific context element.</li>
-        </ul>
-      {{/if}}
-      
-      {{#if (eq key "path")}}
-        <p class="placeholder">Path attributes contain path expressions in the form of a sequence of model element names. They can be:</p>
-        <ul>
-          <li><strong>Absolute Path:</strong> Paths that start from the root of the model and name connected elements.</li>
-          <li><strong>Relative Path:</strong> Paths that are resolved relative to a specific element context.</li>
-        </ul>
+      {{#if subcategories.length}}
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each subcategories}}
+          <tr>
+            <td><strong id="subcategory-{{id}}">{{name}}</strong></td>
+            <td>{{description}}</td>
+          </tr>
+          {{/each}}
+        </tbody>
+      </table>
       {{/if}}
     </section>
     {{/each}}
