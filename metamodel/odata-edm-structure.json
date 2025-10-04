@@ -167,10 +167,44 @@
             ],
             "attributes": {
                 "Target": {
-                    "category": "path",
-                    "description": "target path expression",
-                    "ref": "#AttributeTarget.8.1",
-                    "subcategory": "Absolute Path"
+                    "category": "reference",
+                    "description": "The target of an annotation is the model element the term is applied to.",
+                    "ref": "#Target",
+                    "targets": [
+                        "Action",
+                        "ActionImport",
+                        "Annotation",
+                        "Apply",
+                        "Cast",
+                        "Collection",
+                        "ComplexType",
+                        "EntityContainer",
+                        "EntitySet",
+                        "EntityType",
+                        "EnumType",
+                        "Function",
+                        "FunctionImport",
+                        "If",
+                        "Include",
+                        "IsOf",
+                        "LabeledElement",
+                        "Member",
+                        "NavigationProperty",
+                        "Null",
+                        "OnDelete",
+                        "Parameter",
+                        "Property",
+                        "PropertyValue",
+                        "Record",
+                        "Reference",
+                        "ReferentialConstraint",
+                        "ReturnType",
+                        "Schema",
+                        "Singleton",
+                        "Term",
+                        "TypeDefinition",
+                        "UrlRef"
+                    ]
                 },
                 "Qualifier": {
                     "category": "basic",
@@ -935,7 +969,6 @@
             "name": "Reference Attributes"
         },
         "path": {
-
             "description": "Path Attribute values are a non-empty sequences of model element each related to the previous one. In XML/JSON they are represented as a sequence of strings of element names with (mostly but not always) '/' delimiters",
             "note": "Path are different from references in that they describe how one reaches an element through individual steps through connected elements and not just pointing at a single element.",
             "name": "Path Attributes",
