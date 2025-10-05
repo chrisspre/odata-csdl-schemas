@@ -256,14 +256,14 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="edmx-version">
             <td>
               Version
             </td>
             <td>
               version number string
             </td>
-            <td>basic: <a href="#subcategory-string">string</a></td>
+            <td>Basic <a href="#subcategory-string">string</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeVersion.2.1" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -317,14 +317,14 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="reference-uri">
             <td>
               Uri
             </td>
             <td>
               URI string
             </td>
-            <td>basic: <a href="#subcategory-uri">uri</a></td>
+            <td>Basic <a href="#subcategory-uri">uri</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeUri.4.1" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -360,26 +360,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="schema-namespace">
             <td>
               Namespace
             </td>
             <td>
               A simple identifier used to uniquely identify the element within its containing scope.
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeNamespace.5.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="schema-alias">
             <td>
               Alias
             </td>
             <td>
               The alias of a schema MAY be used instead of the namespaceto identify model elements of that schema.
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeAlias.5.2" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -415,26 +415,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="include-namespace">
             <td>
               Namespace
             </td>
             <td>
               namespace reference
             </td>
-            <td>reference to: <a href="#schema">Schema</a></td>
+            <td>Reference to <a href="#schema">Schema</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeNamespace.5.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="include-alias">
             <td>
               Alias
             </td>
             <td>
               The value that can be used in qualified names instead of the namespace.
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeAlias.5.2" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -470,38 +470,38 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="includeannotations-termnamespace">
             <td>
               TermNamespace
             </td>
             <td>
               namespace reference
             </td>
-            <td>reference to: <a href="#schema">Schema</a></td>
+            <td>Reference to <a href="#schema">Schema</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeTermNamespace.6.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="includeannotations-qualifier">
             <td>
               Qualifier
             </td>
             <td>
               Optional qualifier to distinguish multiple instances
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeQualifier.6.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="includeannotations-targetnamespace">
             <td>
               TargetNamespace
             </td>
             <td>
               namespace reference
             </td>
-            <td>reference to: <a href="#schema">Schema</a></td>
+            <td>Reference to <a href="#schema">Schema</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeTargetNamespace.6.3" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -537,38 +537,38 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="action-name">
             <td>
               Name
             </td>
             <td>
               The action’s name.
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="action-isbound">
             <td>
               IsBound
             </td>
             <td>
               Whether the action/function is bound to a specific entity type
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeIsBound.21.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="action-entitysetpath">
             <td>
               EntitySetPath
             </td>
             <td>
               entity set path expression
             </td>
-            <td><span class="type-path">relative path</span></td>
+            <td><a href="#subcategory-entitysetpath">Entity set path</a> <em>(resolved from binding parameter's type)</em></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeEntitySetPath.21.3" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -604,26 +604,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="annotations-target">
             <td>
               Target
             </td>
             <td>
-              The target of an annotation is the model element the term is applied to.
+              The target of the annotations is the model element the terms are applied to.
             </td>
-            <td>reference to: <a href="#action">Action</a>, <a href="#actionimport">ActionImport</a>, <a href="#annotation">Annotation</a>, <a href="#apply">Apply</a>, <a href="#cast">Cast</a>, <a href="#collection">Collection</a>, <a href="#complextype">ComplexType</a>, <a href="#entitycontainer">EntityContainer</a>, <a href="#entityset">EntitySet</a>, <a href="#entitytype">EntityType</a>, <a href="#enumtype">EnumType</a>, <a href="#function">Function</a>, <a href="#functionimport">FunctionImport</a>, <a href="#if">If</a>, <a href="#include">Include</a>, <a href="#isof">IsOf</a>, <a href="#labeledelement">LabeledElement</a>, <a href="#member">Member</a>, <a href="#navigationproperty">NavigationProperty</a>, <a href="#null">Null</a>, <a href="#ondelete">OnDelete</a>, <a href="#parameter">Parameter</a>, <a href="#property">Property</a>, <a href="#propertyvalue">PropertyValue</a>, <a href="#record">Record</a>, <a href="#reference">Reference</a>, <a href="#referentialconstraint">ReferentialConstraint</a>, <a href="#returntype">ReturnType</a>, <a href="#schema">Schema</a>, <a href="#singleton">Singleton</a>, <a href="#term">Term</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#urlref">UrlRef</a></td>
+            <td>Reference to <a href="#action">Action</a>, <a href="#actionimport">ActionImport</a>, <a href="#annotation">Annotation</a>, <a href="#complextype">ComplexType</a>, <a href="#entitycontainer">EntityContainer</a>, <a href="#entityset">EntitySet</a>, <a href="#entitytype">EntityType</a>, <a href="#enumtype">EnumType</a>, <a href="#function">Function</a>, <a href="#functionimport">FunctionImport</a>, <a href="#member">Member</a>, <a href="#navigationproperty">NavigationProperty</a>, <a href="#ondelete">OnDelete</a>, <a href="#parameter">Parameter</a>, <a href="#property">Property</a>, <a href="#reference">Reference</a>, <a href="#referentialconstraint">ReferentialConstraint</a>, <a href="#returntype">ReturnType</a>, <a href="#schema">Schema</a>, <a href="#singleton">Singleton</a>, <a href="#term">Term</a>, or <a href="#typedefinition">TypeDefinition</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#Target" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="annotations-qualifier">
             <td>
               Qualifier
             </td>
             <td>
               Optional qualifier to distinguish multiple instances
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeQualifier.6.2" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -659,50 +659,50 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="complextype-name">
             <td>
               Name
             </td>
             <td>
               The name identifier of the element
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="complextype-basetype">
             <td>
               BaseType
             </td>
             <td>
               qualified name of a edm:ComplexType
             </td>
-            <td>reference to: <a href="#complextype">ComplexType</a></td>
+            <td>Reference to <a href="#complextype">ComplexType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeBaseType.9.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="complextype-abstract">
             <td>
               Abstract
             </td>
             <td>
               Whether the type is abstract and cannot be instantiated directly
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeAbstract.9.3" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="complextype-opentype">
             <td>
               OpenType
             </td>
             <td>
               Whether the type allows additional properties not explicitly declared
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeOpenType.9.4" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -738,26 +738,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="entitycontainer-name">
             <td>
               Name
             </td>
             <td>
               The EntityContainer&#x27;s name
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="entitycontainer-extends">
             <td>
               Extends
             </td>
             <td>
               qualified entity container name
             </td>
-            <td>reference to: <a href="#entitycontainer">EntityContainer</a></td>
+            <td>Reference to <a href="#entitycontainer">EntityContainer</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeExtends.24.2" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -793,62 +793,62 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="entitytype-name">
             <td>
               Name
             </td>
             <td>
               The entity type’s name that MUST be unique within its schema.
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="entitytype-basetype">
             <td>
               BaseType
             </td>
             <td>
               qualified name of an edm:EntityType
             </td>
-            <td>reference to: <a href="#entitytype">EntityType</a></td>
+            <td>Reference to <a href="#entitytype">EntityType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeBaseType.9.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="entitytype-abstract">
             <td>
               Abstract
             </td>
             <td>
               Whether the type is abstract and cannot be instantiated directly
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeAbstract.9.3" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="entitytype-opentype">
             <td>
               OpenType
             </td>
             <td>
               Whether the type allows additional properties not explicitly declared
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeOpenType.9.4" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="entitytype-hasstream">
             <td>
               HasStream
             </td>
             <td>
               Whether the entity type supports media resources
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeHasStream.9.5" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -884,19 +884,19 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="enumtype-name">
             <td>
               Name
             </td>
             <td>
               The enumeration type’s name
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="enumtype-underlyingtype">
             <td>
               UnderlyingType
             </td>
@@ -904,19 +904,19 @@
               qualified name of and integer type
               <em>(restricted to: Edm.Byte, Edm.SByte, Edm.Int16, Edm.Int32, or Edm.Int64)</em>
             </td>
-            <td>reference to: <a href="#primitivetype">PrimitiveType</a> or <a href="#enumtype">EnumType</a></td>
+            <td>Reference to <a href="#primitivetype">PrimitiveType</a> or <a href="#enumtype">EnumType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeUnderlyingType.17.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="enumtype-isflags">
             <td>
               IsFlags
             </td>
             <td>
               Whether the enumeration supports bitwise operations
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeIsFlags.17.3" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -952,50 +952,50 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="function-name">
             <td>
               Name
             </td>
             <td>
               The function&#x27;s name.
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="function-isbound">
             <td>
               IsBound
             </td>
             <td>
               Whether the action/function is bound to a specific entity type
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeIsBound.21.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="function-entitysetpath">
             <td>
               EntitySetPath
             </td>
             <td>
               entity set path expression
             </td>
-            <td><span class="type-path">relative path</span></td>
+            <td><a href="#subcategory-entitysetpath">Entity set path</a> <em>(resolved from binding parameter's type)</em></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeEntitySetPath.21.3" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="function-iscomposable">
             <td>
               IsComposable
             </td>
             <td>
               Whether the function can be used in composition with other functions
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeIsComposable.21.4" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1031,75 +1031,77 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="term-name">
             <td>
               Name
             </td>
             <td>
               The term’s name.
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.30.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="term-type">
             <td>
               Type
             </td>
             <td>
               qualified type name or collection
             </td>
-            <td>reference to: <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
+            <td>Reference to <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeType.30.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="term-nullable">
             <td>
               Nullable
             </td>
             <td>
               Whether the property can have null values
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeNullable.30.3" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="term-defaultvalue">
             <td>
               DefaultValue
             </td>
             <td>
               primitive value
             </td>
-            <td>basic: <a href="#subcategory-primitive-value">primitive-value</a></td>
+            <td>Basic <a href="#subcategory-primitive-value">primitive-value</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeDefaultValue.30.4" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="term-baseterm">
             <td>
               BaseTerm
             </td>
             <td>
               qualified term name
             </td>
-            <td>reference to: <a href="#term">Term</a></td>
+            <td>Reference to <a href="#term">Term</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeBaseTerm.30.5" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="term-appliesto">
             <td>
               AppliesTo
             </td>
             <td>
               specifies a list of model elements to which the term MAY be applied to.
-              <em>Allowed values: <code>Action</code>, <code>ActionImport</code>, <code>Annotation</code>, <code>Apply</code>, <code>Cast</code>, <code>Collection</code>, <code>ComplexType</code>, <code>EntityContainer</code>, <code>EntitySet</code>, <code>EntityType</code>, <code>EnumType</code>, <code>Function</code>, <code>FunctionImport</code>, <code>If</code>, <code>Include</code>, <code>IsOf</code>, <code>LabeledElement</code>, <code>Member</code>, <code>NavigationProperty</code>, <code>Null</code>, <code>OnDelete</code>, <code>Parameter</code>, <code>Property</code>, <code>PropertyValue</code>, <code>Record</code>, <code>Reference</code>, <code>ReferentialConstraint</code>, <code>ReturnType</code>, <code>Schema</code>, <code>Singleton</code>, <code>Term</code>, <code>TypeDefinition</code>, <code>UrlRef</code></em>
+              <p>
+                <em>Allowed values: <code>Action</code>, <code>ActionImport</code>, <code>Annotation</code>, <code>Apply</code>, <code>Cast</code>, <code>Collection</code>, <code>ComplexType</code>, <code>EntityContainer</code>, <code>EntitySet</code>, <code>EntityType</code>, <code>EnumType</code>, <code>Function</code>, <code>FunctionImport</code>, <code>If</code>, <code>Include</code>, <code>IsOf</code>, <code>LabeledElement</code>, <code>Member</code>, <code>NavigationProperty</code>, <code>Null</code>, <code>OnDelete</code>, <code>Parameter</code>, <code>Property</code>, <code>PropertyValue</code>, <code>Record</code>, <code>Reference</code>, <code>ReferentialConstraint</code>, <code>ReturnType</code>, <code>Schema</code>, <code>Singleton</code>, <code>Term</code>, <code>TypeDefinition</code>, <code>UrlRef</code></em>
+              </p>
             </td>
-            <td>basic: <a href="#subcategory-value">value</a></td>
+            <td>Basic <a href="#subcategory-value">value</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#Applicability" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1135,14 +1137,14 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="primitivetype-name">
             <td>
               Name
             </td>
             <td>
               The name identifier of the element
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
             </td>
           </tr>
@@ -1177,19 +1179,19 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="typedefinition-name">
             <td>
               Name
             </td>
             <td>
               The name identifier of the element
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="typedefinition-underlyingtype">
             <td>
               UnderlyingType
             </td>
@@ -1197,7 +1199,7 @@
               qualified name of primitive type
               <em>(cannot be another type definition)</em>
             </td>
-            <td>reference to: <a href="#primitivetype">PrimitiveType</a> or <a href="#enumtype">EnumType</a></td>
+            <td>Reference to <a href="#primitivetype">PrimitiveType</a> or <a href="#enumtype">EnumType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeUnderlyingType.17.2" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1233,31 +1235,31 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="actionimport-name">
             <td>
               Name
             </td>
             <td>
               The ActionImport&#x27;s name.
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.28.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="actionimport-action">
             <td>
               Action
             </td>
             <td>
               qualified unbound action name
             </td>
-            <td>reference to: <a href="#action">Action</a></td>
+            <td>Reference to <a href="#action">Action</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeAction.28.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="actionimport-entityset">
             <td>
               EntitySet
             </td>
@@ -1265,7 +1267,7 @@
               If the imported action returns an entity or a collection of entities, this specifies the entity set that contains the returned entity/entities
               <br><em>CSDL XML and CSDL JSON allow to specify this as either just the name of an EntitySet or Singlton in the same container or the target path to an element in a different container.</em>
             </td>
-            <td>reference to: <a href="#entityset">EntitySet</a> or <a href="#singleton">Singleton</a></td>
+            <td>Reference to <a href="#entityset">EntitySet</a> or <a href="#singleton">Singleton</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeEntitySet.28.3" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1301,38 +1303,38 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="entityset-name">
             <td>
               Name
             </td>
             <td>
               The value of Name is the entity set’s name
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="entityset-entitytype">
             <td>
               EntityType
             </td>
             <td>
               qualified entity type name
             </td>
-            <td>reference to: <a href="#entitytype">EntityType</a></td>
+            <td>Reference to <a href="#entitytype">EntityType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeEntityType.25.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="entityset-includeinservicedocument">
             <td>
               IncludeInServiceDocument
             </td>
             <td>
               Whether to include this element in the service document
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeIncludeInServiceDocument.25.3" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1368,50 +1370,50 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="functionimport-name">
             <td>
               Name
             </td>
             <td>
               The function import’s name.
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.29.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="functionimport-function">
             <td>
               Function
             </td>
             <td>
               qualified unbound function name
             </td>
-            <td>reference to: <a href="#function">Function</a></td>
+            <td>Reference to <a href="#function">Function</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeFunction.29.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="functionimport-entityset">
             <td>
               EntitySet
             </td>
             <td>
               If the imported action returns an entity or a collection of entities, this specifies the entity set that contains the returned entitie(s)
             </td>
-            <td>reference to: <a href="#entityset">EntitySet</a> or <a href="#singleton">Singleton</a></td>
+            <td>Reference to <a href="#entityset">EntitySet</a> or <a href="#singleton">Singleton</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeIncludeInServiceDocument.29.4" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="functionimport-includeinservicedocument">
             <td>
               IncludeInServiceDocument
             </td>
             <td>
               Whether to include this element in the service document
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeIncludeInServiceDocument.25.3" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1465,26 +1467,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="member-name">
             <td>
               Name
             </td>
             <td>
               The name identifier of the element
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="member-value">
             <td>
               Value
             </td>
             <td>
               integer value
             </td>
-            <td>basic: <a href="#subcategory-integer">integer</a></td>
+            <td>Basic <a href="#subcategory-integer">integer</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeValue.18.2" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1520,62 +1522,62 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="navigationproperty-name">
             <td>
               Name
             </td>
             <td>
               The name identifier of the element
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="navigationproperty-type">
             <td>
               Type
             </td>
             <td>
               qualified entity type name or collection of that
             </td>
-            <td>reference to: <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
+            <td>Reference to <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeType.12.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="navigationproperty-nullable">
             <td>
               Nullable
             </td>
             <td>
               Whether the property can have null values
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeNullable.12.3" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="navigationproperty-partner">
             <td>
               Partner
             </td>
             <td>
               path to partner navigation property
             </td>
-            <td><span class="type-path">relative path</span></td>
+            <td><a href="#subcategory-navigationpath">Navigation path</a> <em>(resolved from navigation property's target type)</em></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributePartner.13.4" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="navigationproperty-containstarget">
             <td>
               ContainsTarget
             </td>
             <td>
               Whether the navigation property contains its target entities
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeContainsTarget.13.5" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1611,38 +1613,38 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="parameter-name">
             <td>
               Name
             </td>
             <td>
               The name identifier of the element
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="parameter-type">
             <td>
               Type
             </td>
             <td>
               qualified type name or collection
             </td>
-            <td>reference to: <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
+            <td>Reference to <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeType.12.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="parameter-nullable">
             <td>
               Nullable
             </td>
             <td>
               Whether the property can have null values
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeNullable.12.3" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1678,63 +1680,65 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="property-name">
             <td>
               Name
             </td>
             <td>
               
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="property-type">
             <td>
               Type
             </td>
             <td>
               qualified type name or collection of that
             </td>
-            <td>reference to: <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
+            <td>Reference to <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeType.12.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="property-nullable">
             <td>
               Nullable
             </td>
             <td>
               Whether the property can have null values
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeNullable.12.3" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="property-defaultvalue">
             <td>
               DefaultValue
             </td>
             <td>
               the model&#x27;s value of the attribute when the attribute is not present in CSDL
             </td>
-            <td>basic: <a href="#subcategory-primitive-value">primitive-value</a></td>
+            <td>Basic <a href="#subcategory-primitive-value">primitive-value</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeDefaultValue.12.4" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="property-scale">
             <td>
               Scale
             </td>
             <td>
               specifies the maximum number of digits allowed to the right of the decimal point.
-              <em>Allowed values: <code>floating</code>, <code>variable</code></em>
+              <p>
+                <em>Allowed values: <code>floating</code>, <code>variable</code></em>
+              </p>
             </td>
-            <td>basic: <a href="#subcategory-non-negative-integer">non-negative-integer</a></td>
+            <td>Basic <a href="#subcategory-non-negative-integer">non-negative-integer</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeDefaultValue.12.4" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1770,26 +1774,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="returntype-type">
             <td>
               Type
             </td>
             <td>
               qualified type name or collection
             </td>
-            <td>reference to: <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
+            <td>Reference to <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeType.12.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="returntype-nullable">
             <td>
               Nullable
             </td>
             <td>
               Whether the property can have null values
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeNullable.12.3" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1825,38 +1829,38 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="singleton-name">
             <td>
               Name
             </td>
             <td>
               The value of Name is the singleton&#x27;s name
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="singleton-type">
             <td>
               Type
             </td>
             <td>
               qualified entity type name
             </td>
-            <td>reference to: <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
+            <td>Reference to <a href="#entitytype">EntityType</a>, <a href="#complextype">ComplexType</a>, <a href="#enumtype">EnumType</a>, <a href="#typedefinition">TypeDefinition</a>, or <a href="#primitivetype">PrimitiveType</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeType.12.2" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="singleton-nullable">
             <td>
               Nullable
             </td>
             <td>
               Whether the property can have null values
             </td>
-            <td>basic: <a href="#subcategory-boolean">boolean</a></td>
+            <td>Basic <a href="#subcategory-boolean">boolean</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeNullable.12.3" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1892,26 +1896,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="navigationpropertybinding-path">
             <td>
               Path
             </td>
             <td>
               navigation property path expression
             </td>
-            <td><span class="type-path">relative path</span></td>
+            <td><a href="#subcategory-navigationpath">Navigation path</a> <em>(resolved from binding EntitySet or Singleton)</em></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributePath.27.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="navigationpropertybinding-target">
             <td>
               Target
             </td>
             <td>
               target path to entity set/singleton
             </td>
-            <td><span class="type-path">relative path</span></td>
+            <td><a href="#subcategory-containerpath">Container path</a> <em>(resolved from EntityContainer)</em></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeTarget.27.2" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1947,15 +1951,17 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="ondelete-action">
             <td>
               Action
             </td>
             <td>
               action the service will take on related entities when the entity is deleted.
-              <em>Allowed values: <code>Cascade</code>, <code>None</code>, <code>SetNull</code>, <code>SetDefault</code></em>
+              <p>
+                <em>Allowed values: <code>Cascade</code>, <code>None</code>, <code>SetNull</code>, <code>SetDefault</code></em>
+              </p>
             </td>
-            <td>basic: <a href="#subcategory-value">value</a></td>
+            <td>Basic <a href="#subcategory-value">value</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeAction.15.1" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -1991,26 +1997,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="propertyref-name">
             <td>
               Name
             </td>
             <td>
               path to structural property
             </td>
-            <td><span class="type-path">relative path</span></td>
+            <td><a href="#subcategory-propertypath">Property path</a> <em>(resolved from parent EntityType)</em></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeName.9.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="propertyref-alias">
             <td>
               Alias
             </td>
             <td>
               Alternative name that can be used to reference the property
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeAlias.5.2" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -2046,26 +2052,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="referentialconstraint-property">
             <td>
               Property
             </td>
             <td>
               path to dependent property
             </td>
-            <td><span class="type-path">relative path</span></td>
+            <td><a href="#subcategory-propertypath">Property path</a> <em>(resolved from parent EntityType)</em></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeProperty.14.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="referentialconstraint-referencedproperty">
             <td>
               ReferencedProperty
             </td>
             <td>
               path to principal property
             </td>
-            <td><span class="type-path">relative path</span></td>
+            <td><a href="#subcategory-propertypath">Property path</a> <em>(resolved from navigation property's target type)</em></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeReferencedProperty.14.2" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -2101,26 +2107,26 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr id="annotation-term">
             <td>
               Term
             </td>
             <td>
               qualified term name
             </td>
-            <td>reference to: <a href="#term">Term</a></td>
+            <td>Reference to <a href="#term">Term</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#AttributeTerm.31.1" target="_blank" rel="noopener">[spec]</a>
             </td>
           </tr>
-          <tr>
+          <tr id="annotation-qualifier">
             <td>
               Qualifier
             </td>
             <td>
               Optional qualifier to distinguish multiple instances
             </td>
-            <td>basic: <a href="#subcategory-simple-identifier">simple-identifier</a></td>
+            <td>Basic <a href="#subcategory-simple-identifier">simple-identifier</a></td>
              <td>
               <a href="https://docs.oasis-open.org/odata/odata-csdl-xml/v4.02/odata-csdl-xml-v4.02.html#Qualifier" target="_blank" rel="noopener">[spec]</a>
             </td>
@@ -2141,36 +2147,58 @@
           <tr>
             <th>Name</th>
             <th>Description</th>
+            <th>Used by</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td><strong id="subcategory-boolean">boolean</strong></td>
             <td>truth value:  true of false</td>
+            <td>
+                <a href="#action-isbound">Action.IsBound</a>, <a href="#complextype-abstract">ComplexType.Abstract</a>, <a href="#complextype-opentype">ComplexType.OpenType</a>, <a href="#entitytype-abstract">EntityType.Abstract</a>, <a href="#entitytype-opentype">EntityType.OpenType</a>, <a href="#entitytype-hasstream">EntityType.HasStream</a>, <a href="#enumtype-isflags">EnumType.IsFlags</a>, <a href="#function-isbound">Function.IsBound</a>, <a href="#function-iscomposable">Function.IsComposable</a>, <a href="#term-nullable">Term.Nullable</a>, <a href="#entityset-includeinservicedocument">EntitySet.IncludeInServiceDocument</a>, <a href="#functionimport-includeinservicedocument">FunctionImport.IncludeInServiceDocument</a>, <a href="#navigationproperty-nullable">NavigationProperty.Nullable</a>, <a href="#navigationproperty-containstarget">NavigationProperty.ContainsTarget</a>, <a href="#parameter-nullable">Parameter.Nullable</a>, <a href="#property-nullable">Property.Nullable</a>, <a href="#returntype-nullable">ReturnType.Nullable</a>, <a href="#singleton-nullable">Singleton.Nullable</a>
+            </td>
           </tr>
           <tr>
             <td><strong id="subcategory-simple-identifier">simple-identifier</strong></td>
             <td>Simple name identifier following XML naming rules</td>
+            <td>
+                <a href="#schema-namespace">Schema.Namespace</a>, <a href="#schema-alias">Schema.Alias</a>, <a href="#include-alias">Include.Alias</a>, <a href="#includeannotations-qualifier">IncludeAnnotations.Qualifier</a>, <a href="#action-name">Action.Name</a>, <a href="#annotations-qualifier">Annotations.Qualifier</a>, <a href="#complextype-name">ComplexType.Name</a>, <a href="#entitycontainer-name">EntityContainer.Name</a>, <a href="#entitytype-name">EntityType.Name</a>, <a href="#enumtype-name">EnumType.Name</a>, <a href="#function-name">Function.Name</a>, <a href="#term-name">Term.Name</a>, <a href="#primitivetype-name">PrimitiveType.Name</a>, <a href="#typedefinition-name">TypeDefinition.Name</a>, <a href="#actionimport-name">ActionImport.Name</a>, <a href="#entityset-name">EntitySet.Name</a>, <a href="#functionimport-name">FunctionImport.Name</a>, <a href="#member-name">Member.Name</a>, <a href="#navigationproperty-name">NavigationProperty.Name</a>, <a href="#parameter-name">Parameter.Name</a>, <a href="#property-name">Property.Name</a>, <a href="#singleton-name">Singleton.Name</a>, <a href="#propertyref-alias">PropertyRef.Alias</a>, <a href="#annotation-qualifier">Annotation.Qualifier</a>
+            </td>
           </tr>
           <tr>
             <td><strong id="subcategory-integer">integer</strong></td>
             <td>Whole number value</td>
+            <td>
+                <a href="#member-value">Member.Value</a>
+            </td>
           </tr>
           <tr>
             <td><strong id="subcategory-positive-integer">positive-integer</strong></td>
             <td>Integer value greater than zero</td>
+            <td>
+                <em>(none)</em>
+            </td>
           </tr>
           <tr>
             <td><strong id="subcategory-non-negative-integer">non-negative-integer</strong></td>
             <td>Integer value greater than or equal to zero</td>
+            <td>
+                <a href="#property-scale">Property.Scale</a>
+            </td>
           </tr>
           <tr>
             <td><strong id="subcategory-uri">uri</strong></td>
             <td>Uniform Resource Identifier</td>
+            <td>
+                <a href="#reference-uri">Reference.Uri</a>
+            </td>
           </tr>
           <tr>
             <td><strong id="subcategory-primitive-value">primitive-value</strong></td>
             <td>any primitive value (string, number, boolean, etc.)</td>
+            <td>
+                <a href="#term-defaultvalue">Term.DefaultValue</a>, <a href="#property-defaultvalue">Property.DefaultValue</a>
+            </td>
           </tr>
         </tbody>
       </table>
@@ -2182,23 +2210,44 @@
     </section>
     <section>
       <h3 id="category-path">Path Attributes</h3>
-      <p>Path Attribute values are a non-empty sequences of model element each related to the previous one. In XML/JSON they are represented as a sequence of strings of element names with (mostly but not always) &#x27;/&#x27; delimiters</p>
+      <p>Path Attribute values are a non-empty sequences of model element each related to the previous one. In XML/JSON they are represented as a sequence of strings of element names with (mostly but not always) &#x27;/&#x27; delimiters. Some path attributes have a context property that specifies the starting point or scope for path resolution.</p>
       
       <table>
         <thead>
           <tr>
             <th>Name</th>
             <th>Description</th>
+            <th>Used by</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong id="subcategory-absolute-path">Absolute Path</strong></td>
-            <td>Paths that are naming connected elements by starting from the root of the model</td>
+            <td><strong id="subcategory-entitysetpath">entitysetpath</strong></td>
+            <td>Path expression used in bound operations to specify result entity set, resolved relative to the binding parameter&#x27;s type</td>
+            <td>
+                <a href="#action-entitysetpath">Action.EntitySetPath</a>, <a href="#function-entitysetpath">Function.EntitySetPath</a>
+            </td>
           </tr>
           <tr>
-            <td><strong id="subcategory-relative-path">Relative Path</strong></td>
-            <td>Paths that are resolved relative to a specific element context</td>
+            <td><strong id="subcategory-navigationpath">navigationpath</strong></td>
+            <td>Path expressions for navigation properties and bindings, can include complex properties and containment segments</td>
+            <td>
+                <a href="#navigationproperty-partner">NavigationProperty.Partner</a>, <a href="#navigationpropertybinding-path">NavigationPropertyBinding.Path</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong id="subcategory-propertypath">propertypath</strong></td>
+            <td>A sequence of property names where the first item is a structural property of the context type, and every following item is a property of the previous item&#x27;s type</td>
+            <td>
+                <a href="#propertyref-name">PropertyRef.Name</a>, <a href="#referentialconstraint-property">ReferentialConstraint.Property</a>, <a href="#referentialconstraint-referencedproperty">ReferentialConstraint.ReferencedProperty</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong id="subcategory-containerpath">containerpath</strong></td>
+            <td>Path to entity set or singleton (a &quot;container&quot; of entities) within an entity container context</td>
+            <td>
+                <a href="#navigationpropertybinding-target">NavigationPropertyBinding.Target</a>
+            </td>
           </tr>
         </tbody>
       </table>

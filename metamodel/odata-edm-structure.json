@@ -155,7 +155,8 @@
                     "category": "path",
                     "description": "entity set path expression",
                     "ref": "#AttributeEntitySetPath.21.3",
-                    "subcategory": "Relative Path"
+                    "subcategory": "entitysetpath",
+                    "context": "binding parameter's type"
                 }
             }
         },
@@ -168,15 +169,12 @@
             "attributes": {
                 "Target": {
                     "category": "reference",
-                    "description": "The target of an annotation is the model element the term is applied to.",
+                    "description": "The target of the annotations is the model element the terms are applied to.",
                     "ref": "#Target",
                     "targets": [
                         "Action",
                         "ActionImport",
                         "Annotation",
-                        "Apply",
-                        "Cast",
-                        "Collection",
                         "ComplexType",
                         "EntityContainer",
                         "EntitySet",
@@ -184,26 +182,18 @@
                         "EnumType",
                         "Function",
                         "FunctionImport",
-                        "If",
-                        "Include",
-                        "IsOf",
-                        "LabeledElement",
                         "Member",
                         "NavigationProperty",
-                        "Null",
                         "OnDelete",
                         "Parameter",
                         "Property",
-                        "PropertyValue",
-                        "Record",
                         "Reference",
                         "ReferentialConstraint",
                         "ReturnType",
                         "Schema",
                         "Singleton",
                         "Term",
-                        "TypeDefinition",
-                        "UrlRef"
+                        "TypeDefinition"
                     ]
                 },
                 "Qualifier": {
@@ -379,7 +369,8 @@
                     "category": "path",
                     "description": "entity set path expression",
                     "ref": "#AttributeEntitySetPath.21.3",
-                    "subcategory": "Relative Path"
+                    "subcategory": "entitysetpath",
+                    "context": "binding parameter's type"
                 },
                 "IsComposable": {
                     "category": "basic",
@@ -681,7 +672,8 @@
                     "category": "path",
                     "description": "path to partner navigation property",
                     "ref": "#AttributePartner.13.4",
-                    "subcategory": "Relative Path"
+                    "subcategory": "navigationpath",
+                    "context": "navigation property's target type"
                 },
                 "ContainsTarget": {
                     "category": "basic",
@@ -844,13 +836,15 @@
                     "category": "path",
                     "description": "navigation property path expression",
                     "ref": "#AttributePath.27.1",
-                    "subcategory": "Relative Path"
+                    "subcategory": "navigationpath",
+                    "context": "binding EntitySet or Singleton"
                 },
                 "Target": {
                     "category": "path",
                     "description": "target path to entity set/singleton",
                     "ref": "#AttributeTarget.27.2",
-                    "subcategory": "Relative Path"
+                    "subcategory": "containerpath",
+                    "context": "EntityContainer"
                 }
             }
         },
@@ -881,7 +875,8 @@
                     "category": "path",
                     "description": "path to structural property",
                     "ref": "#AttributeName.9.1",
-                    "subcategory": "Relative Path"
+                    "subcategory": "propertypath",
+                    "context": "parent EntityType"
                 },
                 "Alias": {
                     "category": "basic",
@@ -902,13 +897,15 @@
                     "category": "path",
                     "description": "path to dependent property",
                     "ref": "#AttributeProperty.14.1",
-                    "subcategory": "Relative Path"
+                    "subcategory": "propertypath",
+                    "context": "parent EntityType"
                 },
                 "ReferencedProperty": {
                     "category": "path",
                     "description": "path to principal property",
                     "ref": "#AttributeReferencedProperty.14.2",
-                    "subcategory": "Relative Path"
+                    "subcategory": "propertypath",
+                    "context": "navigation property's target type"
                 }
             }
         },
@@ -969,17 +966,29 @@
             "name": "Reference Attributes"
         },
         "path": {
-            "description": "Path Attribute values are a non-empty sequences of model element each related to the previous one. In XML/JSON they are represented as a sequence of strings of element names with (mostly but not always) '/' delimiters",
+            "description": "Path Attribute values are a non-empty sequences of model element each related to the previous one. In XML/JSON they are represented as a sequence of strings of element names with (mostly but not always) '/' delimiters. Some path attributes have a context property that specifies the starting point or scope for path resolution.",
             "note": "Path are different from references in that they describe how one reaches an element through individual steps through connected elements and not just pointing at a single element.",
             "name": "Path Attributes",
             "subcategories": {
-                "Absolute Path": {
-                    "description": "Paths that are naming connected elements by starting from the root of the model",
-                    "displayName": "absolute path"
+                "entitysetpath": {
+                    "description": "Path expression used in bound operations to specify result entity set, resolved relative to the binding parameter's type",
+                    "displayName": "entity set path",
+                    "targetType": "EntitySet"
                 },
-                "Relative Path": {
-                    "description": "Paths that are resolved relative to a specific element context",
-                    "displayName": "relative path"
+                "navigationpath": {
+                    "description": "Path expressions for navigation properties and bindings, can include complex properties and containment segments",
+                    "displayName": "navigation path",
+                    "targetType": "navigation property"
+                },
+                "propertypath": {
+                    "description": "A sequence of property names where the first item is a structural property of the context type, and every following item is a property of the previous item's type",
+                    "displayName": "property path",
+                    "targetType": "property"
+                },
+                "containerpath": {
+                    "description": "Path to entity set or singleton (a \"container\" of entities) within an entity container context",
+                    "displayName": "container path",
+                    "targetType": "EntitySet/Singleton"
                 }
             }
         }

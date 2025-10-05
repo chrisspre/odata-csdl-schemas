@@ -55,6 +55,38 @@ class HtmlGenerator {
   }
 
   /**
+   * Collect which attributes use each subcategory for enhanced subcategory tables
+   * @returns {Object} Nested object structure {category: {subcategory: [attributeInfo]}}
+   * Each attributeInfo contains: {elementName, attrName, displayText, elementId}
+   */
+  collectSubcategoryUsage() {
+    const usage = {};
+    
+    Object.entries(this.data.elements).forEach(([elementName, element]) => {
+      if (element.attributes && typeof element.attributes === 'object') {
+        Object.entries(element.attributes).forEach(([attrName, attr]) => {
+          if (attr.category && attr.subcategory) {
+            if (!usage[attr.category]) {
+              usage[attr.category] = {};
+            }
+            if (!usage[attr.category][attr.subcategory]) {
+              usage[attr.category][attr.subcategory] = [];
+            }
+            usage[attr.category][attr.subcategory].push({
+              elementName,
+              attrName,
+              displayText: `${elementName}.${attrName}`,
+              attributeId: `${this.makeId(elementName)}-${this.makeId(attrName)}` // Points to specific attribute
+            });
+          }
+        });
+      }
+    });
+    
+    return usage;
+  }
+
+  /**
    * Prepare template data
    */
   prepareTemplateData() {
@@ -96,6 +128,7 @@ class HtmlGenerator {
           const attribute = {
             ...attr,
             name: attrName, // Add the name back for template
+            id: `${elementId}-${this.makeId(attrName)}`, // Unique attribute ID for linking
             specUrl: attr.ref ? this.data.metadata.baseUrl + attr.ref : null,
             symbols: attr.symbols || [],
             typeHtml: this.generateTypeHtml(attr)
@@ -114,6 +147,9 @@ class HtmlGenerator {
       };
     });
     
+    // Collect subcategory usage for enhanced subcategory tables
+    const subcategoryUsage = this.collectSubcategoryUsage();
+    
     // Prepare attribute categories with enhanced data
     const attributeCategories = Object.entries(this.data.attributeCategories).map(([key, category]) => {
       let subcategories = [];
@@ -121,14 +157,16 @@ class HtmlGenerator {
         // Legacy array format
         subcategories = category.subcategories.map(sub => ({
           ...sub,
-          id: this.makeId(sub.name)
+          id: this.makeId(sub.name),
+          usedBy: subcategoryUsage[key]?.[sub.name] || []
         }));
       } else if (category.subcategories && typeof category.subcategories === 'object') {
         // New object format
         subcategories = Object.entries(category.subcategories).map(([subName, sub]) => ({
           ...sub,
           name: subName, // Add the name back for template
-          id: this.makeId(subName)
+          id: this.makeId(subName),
+          usedBy: subcategoryUsage[key]?.[subName] || []
         }));
       }
       
@@ -149,24 +187,41 @@ class HtmlGenerator {
 
   /**
    * Generate the type HTML based on attribute category
+   * 
+   * DESIGN DECISION: Complex formatting logic is handled in JavaScript rather than Handlebars template
+   * 
+   * This approach keeps the template clean and readable while centralizing complex presentation logic
+   * in testable JavaScript code. The alternative would be nested Handlebars conditionals and helpers
+   * that would make the template much harder to read and maintain.
+   * 
+   * Complex logic handled here includes:
+   * - Oxford comma formatting for multiple reference targets ("A, B, or C")
+   * - HTML link generation with proper anchor IDs and escaping
+   * - Conditional target type display for path attributes
+   * - Fallback handling for edge cases
+   * 
+   * @param {Object} attr - The attribute object from JSON with category, subcategory, targets, etc.
+   * @returns {string} HTML string for the Type column in attribute tables
+   * 
+   * Output patterns:
+   * - Basic attributes → "Basic <link>subcategory</link>" (e.g., "Basic simple-identifier")
+   * - Reference attributes → "Reference to <link>Target1</link>, <link>Target2</link>, or <link>Target3</link>"
+   * - Path attributes → "Path <link>subcategory</link> → targetType" (e.g., "Path propertypath → property")
    */
   generateTypeHtml(attr) {
     if (attr.category === 'basic') {
       const subcategory = attr.subcategory || 'value';
       const subcategoryId = this.makeId(subcategory);
-      return `basic: <a href="#subcategory-${subcategoryId}">${subcategory}</a>`;
+      return `Basic <a href="#subcategory-${subcategoryId}">${subcategory}</a>`;
     } else if (attr.category === 'reference') {
-      const subcategory = attr.subcategory || '';
-      // Get display name for subcategory if available
-      const subcategoryDisplayName = this.getSubcategoryDisplayName('reference', subcategory);
-      const typeLabel = subcategoryDisplayName || (subcategory ? `${subcategory} reference` : 'reference');
+      // Reference attributes have no subcategories, only targets
       if (attr.targets && attr.targets.length > 0) {
         const links = attr.targets.map(target => {
           const targetId = this.makeId(target);
           return `<a href="#${targetId}">${target}</a>`;
         });
         
-        // Format with Oxford comma and "or"
+        // Format target links with Oxford comma and "or" for readability
         let linksText;
         if (links.length === 1) {
           linksText = links[0];
@@ -176,15 +231,27 @@ class HtmlGenerator {
           linksText = links.slice(0, -1).join(', ') + ', or ' + links[links.length - 1];
         }
         
-        return `${typeLabel} to: ${linksText}`;
+        return `Reference to ${linksText}`;
       }
-      return typeLabel;
+      return 'Reference';
     } else if (attr.category === 'path') {
+      // Path attributes: show subcategory display name with optional context
       const subcategory = attr.subcategory || '';
-      // Get display name for subcategory if available
-      const subcategoryDisplayName = this.getSubcategoryDisplayName('path', subcategory) || subcategory;
-      const typeLabel = subcategory ? `${subcategoryDisplayName}` : 'path';
-      return `<span class="type-path">${typeLabel}</span>`;
+      if (subcategory) {
+        const subcategoryId = this.makeId(subcategory);
+        const subcategoryData = this.data.attributeCategories.path?.subcategories?.[subcategory];
+        const displayName = subcategoryData?.displayName || subcategory;
+        
+        // Capitalize first letter for proper phrase
+        const capitalizedDisplayName = displayName.charAt(0).toUpperCase() + displayName.slice(1);
+        
+        // Add context information in italics if available
+        const contextInfo = attr.context ? ` <em>(resolved from ${attr.context})</em>` : '';
+        
+        return `<a href="#subcategory-${subcategoryId}">${capitalizedDisplayName}</a>${contextInfo}`;
+      }
+      // Fallback for path attributes without subcategory (shouldn't happen)
+      return `<span class="type-path">path</span>`;
     }
     return attr.category || 'unknown';
   }

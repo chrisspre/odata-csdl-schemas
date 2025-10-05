@@ -267,7 +267,7 @@
         </thead>
         <tbody>
           {{#each attributes}}
-          <tr>
+          <tr id="{{id}}">
             <td>
               {{name}}
             </td>
@@ -280,7 +280,9 @@
               <em>({{constraints}})</em>
               {{/if}}
               {{#if symbols.length}}
-              <em>Allowed values: {{#each symbols}}<code>{{this}}</code>{{#unless @last}}, {{/unless}}{{/each}}</em>
+              <p>
+                <em>Allowed values: {{#each symbols}}<code>{{this}}</code>{{#unless @last}}, {{/unless}}{{/each}}</em>
+              </p>
               {{/if}}
             </td>
             <td>{{{typeHtml}}}</td>
@@ -311,6 +313,7 @@
           <tr>
             <th>Name</th>
             <th>Description</th>
+            <th>Used by</th>
           </tr>
         </thead>
         <tbody>
@@ -318,6 +321,13 @@
           <tr>
             <td><strong id="subcategory-{{id}}">{{name}}</strong></td>
             <td>{{description}}</td>
+            <td>
+              {{#if usedBy.length}}
+                {{#each usedBy}}<a href="#{{attributeId}}">{{displayText}}</a>{{#unless @last}}, {{/unless}}{{/each}}
+              {{else}}
+                <em>(none)</em>
+              {{/if}}
+            </td>
           </tr>
           {{/each}}
         </tbody>
